@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="883" height="1348" viewBox="0 0 883 1348" role="img" aria-label="CostDemo output">
+<rect width="883" height="1348" rx="10" fill="#12161c"/>
+<rect x="0.5" y="0.5" width="882" height="1347" rx="10" fill="none" stroke="#2a323d"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">
+<text x="26" y="34" fill="#ffffff" xml:space="preserve">CostEstimatorKit&#160;—&#160;forecast&#160;an&#160;agent&#160;run&#160;before&#160;it&#160;runs,&#160;then&#160;learn&#160;from&#160;it</text>
+<text x="26" y="54" fill="#c6cdd6" xml:space="preserve">rates&#160;below&#160;are&#160;illustrative,&#160;not&#160;a&#160;vendor&#160;price&#160;feed</text>
+<text x="26" y="94" fill="#7ee0d0" xml:space="preserve">──&#160;1.&#160;One&#160;call&#160;—&#160;the&#160;case&#160;the&#160;intuition&#160;is&#160;built&#160;on&#160;──────────────────</text>
+<text x="26" y="114" fill="#c6cdd6" xml:space="preserve">plan&#160;&#160;&#160;&#160;&#160;&#160;1&#160;step,&#160;no&#160;tools,&#160;2,300&#160;in&#160;/&#160;600&#160;out&#160;expected</text>
+<text x="26" y="134" fill="#b7e08a" xml:space="preserve">forecast&#160;&#160;2300&#160;in&#160;/&#160;600&#160;out&#160;&#160;→&#160;&#160;$0.015900</text>
+<text x="26" y="154" fill="#b7e08a" xml:space="preserve">band&#160;&#160;&#160;&#160;&#160;&#160;$0.009540&#160;…&#160;$0.022260&#160;&#160;(±40%,&#160;prior)</text>
+<text x="26" y="174" fill="#c6cdd6" xml:space="preserve">naive&#160;&#160;&#160;&#160;&#160;matches&#160;exactly&#160;at&#160;1&#160;step:&#160;100%&#160;of&#160;naive</text>
+<text x="26" y="214" fill="#7ee0d0" xml:space="preserve">──&#160;2.&#160;Twelve&#160;steps&#160;—&#160;where&#160;the&#160;flat&#160;estimate&#160;breaks&#160;──────────────────</text>
+<text x="26" y="234" fill="#c6cdd6" xml:space="preserve">plan&#160;&#160;&#160;&#160;&#160;&#160;12&#160;steps,&#160;2&#160;tool&#160;calls/step,&#160;800&#160;tokens&#160;per&#160;tool&#160;result</text>
+<text x="26" y="274" fill="#c6cdd6" xml:space="preserve">step&#160;&#160;&#160;&#160;context&#160;in&#160;&#160;&#160;&#160;out&#160;&#160;&#160;&#160;&#160;</text>
+<text x="26" y="294" fill="#c6cdd6" xml:space="preserve">1&#160;&#160;&#160;&#160;&#160;&#160;&#160;5200&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;350&#160;&#160;&#160;&#160;&#160;</text>
+<text x="26" y="314" fill="#c6cdd6" xml:space="preserve">5&#160;&#160;&#160;&#160;&#160;&#160;&#160;13000&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;350&#160;&#160;&#160;&#160;&#160;</text>
+<text x="26" y="334" fill="#c6cdd6" xml:space="preserve">9&#160;&#160;&#160;&#160;&#160;&#160;&#160;20800&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;350&#160;&#160;&#160;&#160;&#160;</text>
+<text x="26" y="354" fill="#c6cdd6" xml:space="preserve">12&#160;&#160;&#160;&#160;&#160;&#160;26650&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;350&#160;&#160;&#160;&#160;&#160;</text>
+<text x="26" y="394" fill="#c6cdd6" xml:space="preserve">flat&#160;estimate&#160;&#160;&#160;&#160;&#160;&#160;62400&#160;in&#160;/&#160;4200&#160;out&#160;&#160;—&#160;every&#160;step&#160;priced&#160;like&#160;the&#160;first</text>
+<text x="26" y="414" fill="#c6cdd6" xml:space="preserve">accumulating&#160;&#160;&#160;&#160;&#160;&#160;&#160;191100&#160;in&#160;/&#160;4200&#160;out</text>
+<text x="26" y="434" fill="#9ad9ff" xml:space="preserve">understatement&#160;&#160;&#160;&#160;&#160;the&#160;real&#160;forecast&#160;is&#160;293%&#160;of&#160;the&#160;flat&#160;one</text>
+<text x="26" y="454" fill="#b7e08a" xml:space="preserve">cost&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;$0.636300&#160;&#160;&#160;band&#160;$0.381780&#160;…&#160;$0.890820</text>
+<text x="26" y="494" fill="#7ee0d0" xml:space="preserve">──&#160;3.&#160;Prompt&#160;cache&#160;—&#160;the&#160;resend&#160;is&#160;the&#160;whole&#160;bill&#160;────────────────────</text>
+<text x="26" y="514" fill="#b7e08a" xml:space="preserve">cache&#160;hit&#160;0%&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;$0.636300&#160;&#160;&#160;&#160;&#160;100%&#160;of&#160;uncached</text>
+<text x="26" y="534" fill="#b7e08a" xml:space="preserve">cache&#160;hit&#160;50%&#160;&#160;&#160;&#160;&#160;&#160;&#160;$0.378315&#160;&#160;&#160;&#160;&#160;59%&#160;of&#160;uncached</text>
+<text x="26" y="554" fill="#b7e08a" xml:space="preserve">cache&#160;hit&#160;90%&#160;&#160;&#160;&#160;&#160;&#160;&#160;$0.171927&#160;&#160;&#160;&#160;&#160;27%&#160;of&#160;uncached</text>
+<text x="26" y="594" fill="#7ee0d0" xml:space="preserve">──&#160;4.&#160;Compaction&#160;—&#160;the&#160;cap&#160;that&#160;has&#160;to&#160;be&#160;modelled&#160;too&#160;───────────────</text>
+<text x="26" y="614" fill="#b7e08a" xml:space="preserve">30&#160;steps,&#160;no&#160;compaction&#160;&#160;&#160;1004250&#160;in&#160;/&#160;10500&#160;out&#160;&#160;&#160;$3.170250</text>
+<text x="26" y="634" fill="#b7e08a" xml:space="preserve">30&#160;steps,&#160;compacting&#160;&#160;&#160;&#160;&#160;&#160;619050&#160;in&#160;/&#160;10500&#160;out&#160;&#160;&#160;$2.014650</text>
+<text x="26" y="654" fill="#c6cdd6" xml:space="preserve">compactions&#160;fired&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;1</text>
+<text x="26" y="674" fill="#b7e08a" xml:space="preserve">difference&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;$1.155600&#160;—&#160;a&#160;forecast&#160;ignoring&#160;it&#160;is&#160;wrong&#160;high</text>
+<text x="26" y="714" fill="#7ee0d0" xml:space="preserve">──&#160;5.&#160;Retry&#160;overhead&#160;—&#160;work&#160;that&#160;runs&#160;more&#160;than&#160;once&#160;─────────────────</text>
+<text x="26" y="734" fill="#b7e08a" xml:space="preserve">retry&#160;+0%&#160;&#160;&#160;&#160;&#160;&#160;&#160;10800&#160;in&#160;/&#160;720&#160;out&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;$0.003600</text>
+<text x="26" y="754" fill="#b7e08a" xml:space="preserve">retry&#160;+25%&#160;&#160;&#160;&#160;&#160;&#160;13500&#160;in&#160;/&#160;900&#160;out&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;$0.004500</text>
+<text x="26" y="794" fill="#7ee0d0" xml:space="preserve">──&#160;6.&#160;Learning&#160;—&#160;five&#160;runs&#160;against&#160;a&#160;prior&#160;that&#160;is&#160;wrong&#160;─────────────</text>
+<text x="26" y="814" fill="#c6cdd6" xml:space="preserve">prior&#160;200&#160;out/step&#160;·&#160;reality&#160;[700,&#160;950,&#160;600,&#160;880,&#160;640]&#160;out/step&#160;·&#160;alpha&#160;50%&#160;·&#160;tolerance&#160;±20%</text>
+<text x="26" y="854" fill="#c6cdd6" xml:space="preserve">run&#160;&#160;predicted&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;actual&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;err&#160;&#160;&#160;&#160;band&#160;&#160;&#160;&#160;verdict</text>
+<text x="26" y="874" fill="#c6cdd6" xml:space="preserve">1&#160;&#160;&#160;&#160;52800&#160;in&#160;/&#160;1600&#160;out&#160;&#160;&#160;&#160;&#160;&#160;&#160;66800&#160;in&#160;/&#160;5600&#160;out&#160;&#160;&#160;&#160;&#160;&#160;&#160;33%&#160;&#160;&#160;&#160;±40%&#160;&#160;&#160;&#160;overrun</text>
+<text x="26" y="894" fill="#c6cdd6" xml:space="preserve">2&#160;&#160;&#160;&#160;66800&#160;in&#160;/&#160;5600&#160;out&#160;&#160;&#160;&#160;&#160;&#160;&#160;73800&#160;in&#160;/&#160;7600&#160;out&#160;&#160;&#160;&#160;&#160;&#160;&#160;12%&#160;&#160;&#160;&#160;±40%&#160;&#160;&#160;&#160;within</text>
+<text x="26" y="914" fill="#c6cdd6" xml:space="preserve">3&#160;&#160;&#160;&#160;70300&#160;in&#160;/&#160;6600&#160;out&#160;&#160;&#160;&#160;&#160;&#160;&#160;64000&#160;in&#160;/&#160;4800&#160;out&#160;&#160;&#160;&#160;&#160;&#160;&#160;-10%&#160;&#160;&#160;±40%&#160;&#160;&#160;&#160;within</text>
+<text x="26" y="934" fill="#c6cdd6" xml:space="preserve">4&#160;&#160;&#160;&#160;67136&#160;in&#160;/&#160;5696&#160;out&#160;&#160;&#160;&#160;&#160;&#160;&#160;71840&#160;in&#160;/&#160;7040&#160;out&#160;&#160;&#160;&#160;&#160;&#160;&#160;8%&#160;&#160;&#160;&#160;&#160;±18%&#160;&#160;&#160;&#160;within</text>
+<text x="26" y="954" fill="#c6cdd6" xml:space="preserve">5&#160;&#160;&#160;&#160;69488&#160;in&#160;/&#160;6368&#160;out&#160;&#160;&#160;&#160;&#160;&#160;&#160;65120&#160;in&#160;/&#160;5120&#160;out&#160;&#160;&#160;&#160;&#160;&#160;&#160;-7%&#160;&#160;&#160;&#160;±15%&#160;&#160;&#160;&#160;within</text>
+<text x="26" y="994" fill="#9ad9ff" xml:space="preserve">learned&#160;output/step&#160;&#160;&#160;718&#160;&#160;(started&#160;at&#160;the&#160;prior's&#160;200)</text>
+<text x="26" y="1014" fill="#c6cdd6" xml:space="preserve">calibration&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;5&#160;samples&#160;·&#160;MAPE&#160;14%&#160;·&#160;bias&#160;7%</text>
+<text x="26" y="1034" fill="#c6cdd6" xml:space="preserve">settled&#160;/&#160;outstanding&#160;5&#160;/&#160;0</text>
+<text x="26" y="1074" fill="#7ee0d0" xml:space="preserve">──&#160;7.&#160;Handoff&#160;—&#160;the&#160;two&#160;integers&#160;QuotaGovernorKit&#160;reserves&#160;against&#160;───</text>
+<text x="26" y="1094" fill="#c6cdd6" xml:space="preserve">forecast&#160;&#160;&#160;105600&#160;tokens&#160;/&#160;16467000&#160;microcents</text>
+<text x="26" y="1114" fill="#c6cdd6" xml:space="preserve">reserve&#160;&#160;&#160;&#160;Cost(tokens:&#160;105600,&#160;microcents:&#160;16467000)</text>
+<text x="26" y="1134" fill="#c6cdd6" xml:space="preserve">ceiling&#160;&#160;&#160;&#160;Cost(tokens:&#160;147840,&#160;microcents:&#160;23053800)&#160;&#160;&#160;←&#160;the&#160;band's&#160;upper&#160;edge</text>
+<text x="26" y="1154" fill="#c6cdd6" xml:space="preserve">no&#160;import&#160;either&#160;way&#160;—&#160;the&#160;units&#160;line&#160;up,&#160;the&#160;packages&#160;do&#160;not&#160;depend&#160;on&#160;each&#160;other</text>
+<text x="26" y="1194" fill="#7ee0d0" xml:space="preserve">──&#160;8.&#160;Refusals&#160;—&#160;a&#160;plan&#160;that&#160;cannot&#160;be&#160;priced&#160;is&#160;not&#160;priced&#160;──────────</text>
+<text x="26" y="1214" fill="#f0c060" xml:space="preserve">zero&#160;steps&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;refused:&#160;a&#160;plan&#160;must&#160;run&#160;at&#160;least&#160;one&#160;step,&#160;got&#160;0</text>
+<text x="26" y="1234" fill="#f0c060" xml:space="preserve">compaction&#160;below&#160;its&#160;own&#160;floor&#160;&#160;&#160;&#160;refused:&#160;compaction&#160;threshold&#160;4500&#160;is&#160;at&#160;or&#160;below&#160;its&#160;own&#160;floor&#160;5000</text>
+<text x="26" y="1254" fill="#f0c060" xml:space="preserve">unpriced&#160;model&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;refused:&#160;never-priced&#160;has&#160;no&#160;entry&#160;in&#160;this&#160;price&#160;book</text>
+<text x="26" y="1274" fill="#f0c060" xml:space="preserve">settling&#160;the&#160;same&#160;forecast&#160;twice&#160;&#160;refused:&#160;forecast#1&#160;was&#160;already&#160;reconciled;&#160;a&#160;forecast&#160;settles&#160;once</text>
+</g>
+</svg>
